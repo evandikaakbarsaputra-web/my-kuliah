@@ -8,3 +8,7 @@ dasar,3,otomatis,0.0,80,30.5,1840,0,951,1471
 dasar,1,otomatis,0.01,80,30.0,1830,0,1084,1481
 dasar,2,otomatis,0.0,80,33.5,1827,0,987,1481
 dasar,3,otomatis,0.0,80,31.1,1906,0,1003,1481
+muat-hangat,1,otomatis,6.51,80,28.4,131219,3,836,1209
+muat-hangat,2,otomatis,1.07,80,31.2,131091,0,1606,1205
+muat-hangat,3,otomatis,1.33,80,28.5,131211,0,1715,1209
+muat-dingin,1,otomatis,5.85,80,28.7,131372,28,5433,1157
